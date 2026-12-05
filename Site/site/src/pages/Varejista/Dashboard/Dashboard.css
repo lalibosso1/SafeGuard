@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  font-family: 'Inter', 'Poppins', sans-serif;
+  color: #222;
+}
+
+.dashboard-container {
+  flex: 1;
+  background-color: #f6f7f9;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.dashboard-cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.dashboard-card {
+  flex: 1;
+  min-width: 220px;
+  background: linear-gradient(180deg, #1f2f29 0%, #243a31 100%);
+  color: white;
+  border-radius: 14px;
+  padding: 18px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+}
+
+.card-label {
+  font-size: 0.9rem;
+  color: #cfcfcf;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+}
+
+.card-title {
+  margin: 10px 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.3px;
+}
+
+.card-sub {
+  font-size: 0.85rem;
+  color: #bdbdbd;
+}
+
+.card-change {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.positive { color: #4caf50; }
+.red { color: #ff5252; }
+.green { color: #4caf50; }
+
+/* ============================= */
+/*  ÁREA DE GRÁFICO + SEGMENTAÇÃO */
+/* ============================= */
+
+.dashboard-graph-section {
+  display: flex;
+  align-items: stretch; /* deixa ambos na mesma altura */
+  justify-content: space-between;
+  gap: 25px;
+  flex: 1;
+  height: auto;
+}
+
+/* Segmentação */
+.region-segment {
+  flex: 0.8;
+  background-color: #1e2f28;
+  color: #fff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.region-segment h3 {
+  font-size: 1.05rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  padding-bottom: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.region-buttons-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+  justify-content: center;
+}
+
+.region-buttons-vertical button {
+  background-color: #304b3c;
+  color: #fff;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  letter-spacing: 0.3px;
+}
+
+.region-buttons-vertical button:hover {
+  background-color: #3f6e55;
+  transform: scale(1.03);
+}
+
+.region-buttons-vertical button.active {
+  background-color: #4caf50;
+  font-weight: 600;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.6);
+}
+
+/* Caixa informativa */
+.region-info {
+  background-color: #243a31;
+  border-radius: 10px;
+  padding: 14px;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.region-info p {
+  margin: 6px 0;
+}
+
+.region-info span {
+  font-weight: 700;
+  color: #4caf50;
+  font-size: 1.05rem;
+}
+
+/* Gráfico */
+.dashboard-graph {
+  flex: 2.5;
+  background-color: #1e2f28;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  overflow: hidden;
+}
+
+.graph-header {
+  background: linear-gradient(90deg, #2e4d3d 0%, #355c48 100%);
+  color: white;
+  padding: 12px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.4px;
+}
+
+.graph-body {
+  flex: 1;
+  padding: 18px;
+  background: linear-gradient(180deg, #263b32 0%, #1e2f28 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  border-bottom-left-radius: 14px;
+  border-bottom-right-radius: 14px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.3);
+  border-radius: 4px;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+  .dashboard-graph-section {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .region-segment,
+  .dashboard-graph {
+    height: auto;
+  }
+}
