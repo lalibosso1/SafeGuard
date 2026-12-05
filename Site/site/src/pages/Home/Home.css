@@ -1,0 +1,288 @@
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero h2 {
+    font-weight: 500;
+    font-size: 3rem;
+    text-align: center;
+    width: 60rem;
+}
+
+.hero p {
+    font-size: 1rem;
+    text-align: center;
+    width: 40rem;
+    margin: auto;
+    margin-top: 2.5rem;
+    margin-bottom: 0;
+}
+
+.div-link {
+    background-color: #344E41;
+    border: none;
+    border-radius: 3rem;
+    width: 15rem;
+    height: 4rem;
+    color: #fff;
+    font-size: 1.4rem;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    margin: auto;
+    margin-top: 2.5rem; 
+    display: flex;
+    padding: 0 20px;
+}
+
+.div-link-text {
+    height: fit-content;
+    margin: auto;
+    width: 100%;
+    width: fit-content;
+}
+
+.container-images {
+    display: flex;
+    justify-content: space-between;
+    width: 110vw;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.landing-image {
+    width: 21.5rem;
+    height: 22rem;
+    border-radius: 1rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.landing-image:nth-child(even) {
+    margin-top: 2rem;
+}
+
+.container-estatisticas {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.text-estatisticas h2 {
+    font-size: 3rem;
+    font-weight: 500;
+    line-height: 1.5rem;
+}
+
+.text-estatisticas h1 {
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.text-estatisticas p {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: normal;
+    width: 25rem;
+}
+
+.container-grafico-p {
+    width: 600px;
+    height: 600px;
+}
+
+.container-section {
+    background-color: #344E41;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+}
+
+.section-text h2 {
+    font-size: 3rem;
+    width: 32rem;
+    font-weight: 700;
+}
+
+.section-text p {
+    margin-top: 1.5rem;
+    margin-bottom: 3rem;
+    font-size: 1.5rem;
+    width: 38rem;
+    font-weight: 400;
+}
+
+.section-text div {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.section-img img {
+    height: 50rem;
+    
+}
+
+.container-video {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.video-section iframe {
+    width: 1117px;
+    height: 629px;
+}
+
+.video-text {
+    width: 35rem;
+    text-align: end;
+}
+
+.video-text h2 {
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+.video-text p {
+    margin-top: 2rem;
+    font-size: 1.2rem;
+}
+
+.faq {
+    background-color: #344E41;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 100vh;
+}
+
+.faq-img-container {
+    color: white;
+}
+
+.faq-img-container img {
+    width: 43rem;
+}
+
+.faq-img-container h2 {
+    font-size: 8rem;
+    font-weight: 700;
+}
+
+.container-faq {
+    display: flex;
+    margin: 0 15rem;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+}
+
+.pergunta {
+    display: flex;
+    align-items: center;
+}
+
+.pergunta span {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.container-pergunta {
+    padding: 1rem 1.75rem;
+    max-width: 45rem;
+    width: 100%;
+    background-color: white;
+}
+
+.container-pergunta:hover {
+    cursor: pointer;
+}
+
+.container-pergunta:not(:last-child) {
+    margin-bottom: 1.25rem;
+}
+
+.pergunta {
+    display: flex;
+    max-width: 40rem;
+    flex-wrap: wrap;
+}
+
+.container-pergunta-botao {
+    display: flex;
+    margin-left: auto;
+    background-color: transparent;
+    border: none;
+    padding: 2px;
+    width: 2.2rem;
+    height: 2.2rem;
+}
+
+.container-pergunta-botao:hover {
+    cursor: pointer;
+}
+
+.container-resposta {
+    max-height: 0;
+    opacity: 0;
+    width: 35rem;
+    overflow: hidden;
+    transition: opacity 0.4s ease, max-height 0.3s ease;
+}
+
+.container-pergunta-botao.open {
+    transform: rotate(180deg);
+}
+
+.container-pergunta.expanded .container-resposta {
+    max-height: 500px;
+    opacity: 1;
+}
+
+.container-resposta span {
+    margin-top: 1rem ;
+    display: block;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 0.4s ease, max-height 0.4s ease;
+}
+
+.container-resposta .aberta {
+    opacity: 1;
+    max-height: 200px;
+}
+
+.container-resposta .fechada {
+    opacity: 0;
+    max-height: 0;
+}
+
+.pergunta span,
+.container-resposta span {
+    word-break: break-word;
+    white-space: normal;
+}
+
+.resposta {
+    font-family: "Open Sans", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+}

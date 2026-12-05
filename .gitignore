@@ -1,0 +1,14 @@
+﻿# Dependencies and build outputs
+node_modules/
+dist/
+target/
+
+# IDE and local workspace files
+.idea/
+.vscode/
+*.iml
+
+# Local environment and logs
+.env
+.env.*
+*.log

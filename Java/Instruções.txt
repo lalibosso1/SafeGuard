@@ -1,0 +1,4 @@
+1- Abra a pasta Java dentro do seu editor de preferencia
+2- va dentro do arquivo ConnectionFactory.java dentro de factory
+3- altere seu usuario e senha para seu usuario e senha do banco de dados Oracle da fiap
+4- Teste a API dentro do PostMan, Insomnia ou app similar
