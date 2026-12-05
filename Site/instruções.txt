@@ -1,4 +1,0 @@
-1- abra a pasta site dentro da sua IDE de preferencia
-2- abra o terminal e digite "npm i"
-3- digite "npm run dev"
-4- abra o link gerado pelo navegador
